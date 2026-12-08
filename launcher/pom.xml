@@ -11,7 +11,7 @@
             <plugin>
                 <groupId>org.apache.sling</groupId>
                 <artifactId>slingfeature-maven-plugin</artifactId>
-                <version>0.8.0</version>
+                <version>1.9.12</version>
                 <extensions>true</extensions>
                 <executions>
                     <execution>
